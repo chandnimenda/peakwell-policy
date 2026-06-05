@@ -2,7 +2,7 @@
 
 *Last updated: 5 June 2026*
 
-This Privacy Policy explains what information Peakwell collects, how it is used, and the choices you have. If you have any questions, contact **sg@c4e.in**.
+This Privacy Policy explains what information Peakwell collects, how it is used, and the choices you have. If you have any questions, contact **cm@c4e.in**.
 
 ---
 
@@ -73,7 +73,7 @@ You can:
 - **Reset all data** locally via **Profile → Reset all data** (clears the app on this device only).
 - **Delete your entire account** via **Profile → Delete account**. This permanently removes all of your data — every log, weigh-in, photo, saved habit, prescriber question — from our servers and from this device. This action is irreversible.
 
-If you cannot reach the in-app delete (for example, you have lost access to your account), email us at **sg@c4e.in** with the email address on your account and we will delete it within 30 days.
+If you cannot reach the in-app delete (for example, you have lost access to your account), email us at **cm@c4e.in** with the email address on your account and we will delete it within 30 days.
 
 ---
 
@@ -91,4 +91,4 @@ We may update this policy from time to time. Material changes will be posted her
 
 ## Contact
 
-Questions, requests, or feedback: **sg@c4e.in**.
+Questions, requests, or feedback: **cm@c4e.in**.
